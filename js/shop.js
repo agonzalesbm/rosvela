@@ -152,6 +152,7 @@ function openModal(p) {
   $('#pmWpp').lastChild.textContent = p.available ? ' Pedir por WhatsApp' : ' Consultar por WhatsApp';
 
   modal.classList.add('open');
+  modal.querySelector('.modal-panel').scrollTop = 0;
   document.body.classList.add('no-scroll');
   history.replaceState(null, '', `#p=${p.id}`);
   setTimeout(() => $('#pmClose').focus(), 50);

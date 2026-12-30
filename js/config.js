@@ -23,6 +23,7 @@ export const CATEGORIES = [
   { id: 'faldas', label: 'Faldas' },
   { id: 'pantalones', label: 'Pantalones' },
   { id: 'conjuntos', label: 'Conjuntos' },
+  { id: 'deportivos', label: 'Deportivos' },
   { id: 'accesorios', label: 'Accesorios' },
   { id: 'maquillaje', label: 'Maquillaje' },
   { id: 'otros', label: 'Otros' },

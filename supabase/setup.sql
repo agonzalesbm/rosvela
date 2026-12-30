@@ -11,7 +11,7 @@ create table if not exists public.products (
   price        numeric(10,2) not null check (price >= 0),
   category     text not null check (category in (
     'tacos','blusas','carteras','vestidos',
-    'chamarras','faldas','pantalones','conjuntos','accesorios','maquillaje',
+    'chamarras','faldas','pantalones','conjuntos','deportivos','accesorios','maquillaje',
     'otros'
   )),
   sizes        text,                       -- ej: "35, 36, 37" o "S, M, L"
